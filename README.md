@@ -1,29 +1,51 @@
+<div align="center">
+
 # 👋 Hi, I'm Kyle
 
-**FiveM Developer | RedM Developer | Game Server Developer**
+### Full-Stack Developer · FiveM & RedM Server Developer
 
-Lua · JavaScript · TypeScript · React · HTML · CSS · SQL
+I build custom game server resources and the web apps around them.
+
+[![Discord](https://img.shields.io/badge/Discord-@ky.le.lol-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/926035322549178369)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kyleu.022@gmail.com)
+
+</div>
+
+---
 
 ## 🔹 What I Do
 
-🎮 **FiveM Development** — Creating custom resources, gameplay systems, server integrations, and roleplay experiences using Lua and the FiveM API.
-
-⚙️ **Server Development** — Working with frameworks like Qbox, QBCore, and Sandbox, integrating resources, configuring server systems, and improving overall server functionality.
-
-🎨 **UI Development** — Creating and customizing NUI interfaces using HTML, CSS, and JavaScript to make clean and user-friendly in-game experiences.
-
-🛠️ **Resource Development** — Modifying existing resources, troubleshooting scripts, fixing compatibility issues, and building custom features for roleplay servers.
+| Area | Details |
+| --- | --- |
+| 🎮 **Game Servers** | Custom Lua resources and NUI interfaces for FiveM and RedM roleplay |
+| ⚙️ **Integration** | Qbox, QBCore, VORP and Sandbox setup, debugging and compatibility fixes |
+| 🗄️ **Backend** | REST APIs, server-side logic and databases with Node.js, TypeScript, Python and SQL |
+| 🌐 **Frontend** | Responsive interfaces with React, TypeScript, JavaScript, HTML and CSS |
 
 ## 🛠️ Tech Stack
 
-**Languages:** Lua, JavaScript, TypeScript, SQL, HTML, CSS, JSON
+**Languages**
 
-**Frameworks:** Qbox, QBCore, VORP, Sandbox
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
-**Tools:** Git, GitHub, VS Code, Figma
+**Frameworks & Runtime**
 
-## 📬 Contact
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Qbox](https://img.shields.io/badge/Qbox-1F6FEB?style=for-the-badge)
+![QBCore](https://img.shields.io/badge/QBCore-C0392B?style=for-the-badge)
+![VORP](https://img.shields.io/badge/VORP-8B5A2B?style=for-the-badge)
+![Sandbox](https://img.shields.io/badge/Sandbox-555555?style=for-the-badge)
 
-**Discord:** [[@ky.le.lol](https://discord.com/users/926035322549178369)
-**Email:** kyleu.022@gmail.com
+**Tools**
 
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
