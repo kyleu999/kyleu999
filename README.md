@@ -6,6 +6,8 @@
 
 I build custom game server resources and the web apps around them.
 
+**Have a broken script or a server idea? Message me on Discord.**
+
 [![Discord](https://img.shields.io/badge/Discord-@ky.le.lol-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/926035322549178369)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kyleu.022@gmail.com)
 
@@ -22,6 +24,19 @@ I build custom game server resources and the web apps around them.
 | 🗄️ **Backend** | REST APIs, server-side logic and databases with Node.js, TypeScript, Python and SQL |
 | 🌐 **Frontend** | Responsive interfaces with React, TypeScript, JavaScript, HTML and CSS |
 
+## 🚀 Featured Project
+
+### HUD System · FiveM Sandbox
+
+A minimal HUD that shows voice, health, hunger, thirst and more as compact rings in the corner, keeping the screen clear for roleplay.
+
+<div align="center">
+
+<img src="hud-closeup.png" alt="Close-up of the HUD status rings" width="500">
+
+<img src="hud-ingame.png" alt="The HUD running in-game" width="800">
+</div>
+
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -34,10 +49,13 @@ I build custom game server resources and the web apps around them.
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
-**Frameworks & Runtime**
+**Web**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+**Game Server Frameworks**
+
 ![Qbox](https://img.shields.io/badge/Qbox-1F6FEB?style=for-the-badge)
 ![QBCore](https://img.shields.io/badge/QBCore-C0392B?style=for-the-badge)
 ![VORP](https://img.shields.io/badge/VORP-8B5A2B?style=for-the-badge)
