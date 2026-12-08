@@ -35,9 +35,12 @@ A minimal HUD that shows voice, health, hunger, thirst and more as compact rings
 
 ## 🔹 What I Do
 
-- 🎮 **Game servers:** custom Lua resources and NUI interfaces for FiveM and RedM roleplay
-- ⚙️ **Fixes and setup:** framework installs, script debugging and compatibility issues
-- 🌐 **Web:** responsive frontends, REST APIs and databases
+| Area | Details |
+| --- | --- |
+| 🎮 **Game Servers** | Custom Lua resources and NUI interfaces for FiveM and RedM roleplay |
+| ⚙️ **Integration** | Qbox, QBCore, VORP and Sandbox setup, debugging and compatibility fixes |
+| 🗄️ **Backend** | REST APIs, server-side logic and databases with Node.js, TypeScript, Python and SQL |
+| 🌐 **Frontend** | Responsive interfaces with React, TypeScript, JavaScript, HTML and CSS |
 
 ## 🛠️ Tech Stack
 
