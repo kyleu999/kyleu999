@@ -15,15 +15,6 @@ I build custom game server resources and the web apps around them.
 
 ---
 
-## 🔹 What I Do
-
-| Area | Details |
-| --- | --- |
-| 🎮 **Game Servers** | Custom Lua resources and NUI interfaces for FiveM and RedM roleplay |
-| ⚙️ **Integration** | Qbox, QBCore, VORP and Sandbox setup, debugging and compatibility fixes |
-| 🗄️ **Backend** | REST APIs, server-side logic and databases with Node.js, TypeScript, Python and SQL |
-| 🌐 **Frontend** | Responsive interfaces with React, TypeScript, JavaScript, HTML and CSS |
-
 ## 🚀 Featured Project
 
 ### HUD System · FiveM Sandbox
@@ -34,8 +25,19 @@ A minimal HUD that shows voice, health, hunger, thirst and more as compact rings
 
 <img src="hud-closeup.png" alt="Close-up of the HUD status rings" width="500">
 
+<details>
+<summary>See it in-game</summary>
+<br>
 <img src="hud-ingame.png" alt="The HUD running in-game" width="800">
+</details>
+
 </div>
+
+## 🔹 What I Do
+
+- 🎮 **Game servers:** custom Lua resources and NUI interfaces for FiveM and RedM roleplay
+- ⚙️ **Fixes and setup:** framework installs, script debugging and compatibility issues
+- 🌐 **Web:** responsive frontends, REST APIs and databases
 
 ## 🛠️ Tech Stack
 
