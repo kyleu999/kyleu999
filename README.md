@@ -19,7 +19,7 @@ I build custom game server resources and the web apps around them.
 
 ### HUD System · FiveM Sandbox
 
-A minimal HUD that shows voice, health, hunger, thirst and more as compact rings in the corner, keeping the screen clear for roleplay.
+A minimal HUD that shows voice, health, hunger, thirst and more as compact rings in the corner, keeping the screen clear for roleplay. Its settings menu offers live preview, visibility toggles, global HUD scaling and a drag-to-position editor.
 
 <div align="center">
 
@@ -31,6 +31,12 @@ A minimal HUD that shows voice, health, hunger, thirst and more as compact rings
 <img src="hud-ingame.png" alt="The HUD running in-game" width="800">
 </details>
 
+<details>
+<summary>See the settings menu</summary>
+<br>
+<img src="hud-settings.png" alt="The HUD settings menu" width="800">
+</details>
+
 </div>
 
 ## 🔹 What I Do
@@ -40,7 +46,7 @@ A minimal HUD that shows voice, health, hunger, thirst and more as compact rings
 | 🎮 **Game Servers** | Custom Lua resources and NUI interfaces for FiveM and RedM roleplay |
 | ⚙️ **Integration** | Qbox, QBCore, VORP and Sandbox setup, debugging and compatibility fixes |
 | 🗄️ **Backend** | REST APIs, server-side logic and databases with Node.js, TypeScript, Python and SQL |
-| 🌐 **Frontend** | Responsive interfaces with React, TypeScript, JavaScript, HTML and CSS |
+| 🌐 **Frontend** | Responsive interfaces with React, Next.js, TypeScript, JavaScript, HTML and CSS |
 
 ## 🛠️ Tech Stack
 
@@ -57,6 +63,7 @@ A minimal HUD that shows voice, health, hunger, thirst and more as compact rings
 **Web**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 **Game Server Frameworks**
