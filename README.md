@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Kyle
 
-### Full-Stack Developer · FiveM, RedM, Minecraft Server Developer
+### Full-Stack Developer · FiveM, RedM, Minecraft Developer
 
 I build custom game server resources and the web apps around them.
 
